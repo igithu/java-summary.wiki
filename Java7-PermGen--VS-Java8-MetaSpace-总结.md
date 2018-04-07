@@ -88,13 +88,15 @@ Perm这一整块内存来存klass等信息，必不可少地会配置-XX:PermSiz
 
 # 参考文档
 
-[JVM源码分析之Metaspace解密](http://lovestblog.cn/blog/2016/10/29/metaspace/)
+* [JVM源码分析之Metaspace解密](http://lovestblog.cn/blog/2016/10/29/metaspace/)
 
-[什么是Java的永久代（PermGen）内存泄漏](https://www.aliyun.com/jiaocheng/284064.html)
+* [什么是Java的永久代（PermGen）内存泄漏](https://www.aliyun.com/jiaocheng/284064.html)
 
-[JDK8-废弃永久代（PermGen）迎来元空间（Metaspace）](https://www.cnblogs.com/dennyzhangdd/p/6770188.html)
+* [JDK8-废弃永久代（PermGen）迎来元空间（Metaspace）](https://www.cnblogs.com/dennyzhangdd/p/6770188.html)
 
-[java case 3:方法区(PermGen)内存快速飙升问](https://blog.csdn.net/cza55007/article/details/46040351)
+* [java case 3:方法区(PermGen)内存快速飙升问](https://blog.csdn.net/cza55007/article/details/46040351)
+
+* [Java8内存模型—永久代(PermGen)和元空间(Metaspace)](https://www.cnblogs.com/paddix/p/5309550.html)
 
 
 
