@@ -94,6 +94,8 @@ Perm这一整块内存来存klass等信息，必不可少地会配置-XX:PermSiz
 
 [JDK8-废弃永久代（PermGen）迎来元空间（Metaspace）](https://www.cnblogs.com/dennyzhangdd/p/6770188.html)
 
+[java case 3:方法区(PermGen)内存快速飙升问](https://blog.csdn.net/cza55007/article/details/46040351)
+
 
 
 
