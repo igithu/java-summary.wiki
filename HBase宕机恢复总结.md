@@ -1,1 +1,4 @@
-HBase宕机恢复总结
+
+参考文档
+
+[HBase源码：HMaster启动过程](https://yq.aliyun.com/articles/25837)
