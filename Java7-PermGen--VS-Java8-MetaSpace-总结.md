@@ -87,7 +87,9 @@ Klass Metaspace和NoKlass Mestaspace都是所有classloader共享的，所以类
 # 参考文档
 
 [JVM源码分析之Metaspace解密](http://lovestblog.cn/blog/2016/10/29/metaspace/)
+
 [什么是Java的永久代（PermGen）内存泄漏](https://www.aliyun.com/jiaocheng/284064.html)
+
 [JDK8-废弃永久代（PermGen）迎来元空间（Metaspace）](https://www.cnblogs.com/dennyzhangdd/p/6770188.html)
 
 
