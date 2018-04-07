@@ -1,0 +1,1 @@
+HBase 一致性中的SequenceId与MVCC
