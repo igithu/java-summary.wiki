@@ -5,11 +5,19 @@
 在pmap时候经常出现anon匿名的内存使用
 
 
-![pmap-anon](https://github.com/igithu/java-summary/blob/master/images/pmap-anon.png)
+* 000000005d0fd000      12       0       0 -----    [ anon ]
+* 000000005d100000    1016      96      96 rw---    [ anon ]
+* 000000005d1fe000      12       0       0 -----    [ anon ]
+* 000000005d201000    1016      96      96 rw---    [ anon ]
+* 0000000770000000 2359296  594260  594260 rw---    [ anon ]
+* 00007f67a4800000  118784   11464   11464 rw---    [ anon ]
+* 00007f67abd7d000      80      24       0 r-x--  libz.so.1.2.3
+
+***
+
 
 这里面特意查了下，根据Stack Overflow上面的解释很多
-anon实际上是通过malloc或者mmap底层函数调用接口进行内存分配的，在线程栈里面也会分配很多anon内存部分，
-
+anon实际上是通过malloc或者mmap底层函数调用接口进行内存分配的，如果看到很多分配内存大小一样的anon，一般都是在线程栈里面也会分配的内存部分
 
 
 
