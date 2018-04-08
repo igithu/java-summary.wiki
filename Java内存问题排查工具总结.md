@@ -27,4 +27,6 @@ anon实际上是通过malloc或者mmap底层函数调用接口进行内存分配
 
 [进程物理内存远大于Xmx的问题分析](http://lovestblog.cn/blog/2015/08/21/rssxmx/)
 
+[gperftools做堆外内存分析（案例JVM Inflater 内存泄漏分析）](http://www.dylan326.com/2017/09/28/gperftools/)
+
 [Trying to locate a leak! What does anon mean for pmap?](https://stackoverflow.com/questions/1477885/trying-to-locate-a-leak-what-does-anon-mean-for-pmap)
