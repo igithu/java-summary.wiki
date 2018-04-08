@@ -1,0 +1,2 @@
+# 背景
+HBase在宕机的过程需要调用recoverFileLease接口进行对宕机对应的文件进行Recover操作，这里就顺着recoverFileLease的下游 来叙述Recover的过程
