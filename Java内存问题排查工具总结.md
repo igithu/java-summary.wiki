@@ -1,4 +1,11 @@
 
+
+
+# pmap anon问题
+在pmap时候经常出现anon匿名的内存使用 
+
+
+
 参考文档
 
 [记一次java native memory增长问题的排查](http://blog.2baxb.me/archives/918)
